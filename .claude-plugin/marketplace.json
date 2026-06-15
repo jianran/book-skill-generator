@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "book-skill-generator",
+  "description": "Generate Claude Code reference skills from any book",
+  "owner": {
+    "name": "jianran",
+    "url": "https://github.com/jianran"
+  },
+  "plugins": [
+    {
+      "name": "book-skill-generator",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/jianran/book-skill-generator.git"
+      },
+      "description": "Generate Claude Code reference skills from any book. Invoke /book-to-skill \"Book Title\" to web-search the book's concepts and create skill files at ~/.claude/skills/<book-slug>/.",
+      "homepage": "https://github.com/jianran/book-skill-generator",
+      "license": "MIT",
+      "keywords": ["skills", "books", "learning", "generator"]
+    }
+  ]
+}
