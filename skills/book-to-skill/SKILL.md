@@ -60,7 +60,7 @@ Convert the book title to a filesystem slug:
 
 ## Step 4 — Generate Skill Files
 
-Read `skill-template.md` now. For each concept, create a file at:
+Read the template at `~/.claude/skills/book-to-skill/skill-template.md` now. For each concept, create a file at:
 
 ```
 ~/.claude/skills/<book-slug>/<concept-slug>.md
@@ -81,6 +81,7 @@ When a <domain> topic comes up, check `~/.claude/skills/<book-slug>/` — <N> sk
 
 - `/<concept-1-slug>` — <concept-1 description>
 - `/<concept-2-slug>` — <concept-2 description>
+- ... (repeat for all N generated skills)
 ```
 
 Replace `<domain>` with the book's subject area. Match the style of existing entries in CLAUDE.md.
