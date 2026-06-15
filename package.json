@@ -1,0 +1,5 @@
+{
+  "name": "book-skill-generator",
+  "version": "1.0.0",
+  "description": "Generate Claude Code reference skills from any book"
+}
