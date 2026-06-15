@@ -14,7 +14,7 @@ Invoke `/book-to-skill "Book Name"` and Claude will:
 ## Installation
 
 ```bash
-claude plugin install https://github.com/<your-username>/book-skill-generator
+claude plugin install https://github.com/jianran/book-skill-generator
 ```
 
 ## Usage
